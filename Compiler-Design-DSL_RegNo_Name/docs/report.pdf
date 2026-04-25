@@ -1,0 +1,97 @@
+COMPILER DESIGN DSL – FULL REPORT
+
+1. Introduction
+
+Compiler design is a fundamental concept in computer science that involves translating high-level language into machine-understandable form. This project focuses on designing a simple Domain-Specific Language (DSL) compiler using tools like Flex, Bison, and C.
+
+The developed compiler processes basic assignment statements and performs lexical analysis, parsing, and simple semantic validation. The goal is to demonstrate the working of different compiler phases in a simplified manner.
+
+2. Problem Statement
+
+The objective of this project is to design and implement a basic compiler for a custom DSL that can:
+
+Perform lexical analysis using Flex
+Parse input using Bison
+Construct a basic Abstract Syntax Tree (AST)
+Perform simple semantic checks
+Generate intermediate output
+
+The compiler should read input statements and validate their correctness based on defined grammar rules.
+
+3. System Architecture
+
+The compiler follows a modular pipeline architecture:
+
+Input → Lexical Analysis → Syntax Analysis → AST Construction → Semantic Analysis → Output
+Explanation:
+Input Stage: Takes DSL statements as input
+Lexical Analysis: Converts input into tokens
+Syntax Analysis: Validates grammar structure
+AST Construction: Represents hierarchical structure
+Semantic Analysis: Ensures logical correctness
+Output Stage: Displays parsing results
+
+4. Modules Explanation
+
+4.1 Lexical Analysis (Flex)
+Identifies tokens such as identifiers, numbers, operators
+Removes whitespace and irrelevant characters
+Generates token stream for parser
+4.2 Syntax Analysis (Bison)
+Uses grammar rules to validate input
+Ensures correct structure of assignment statements
+Detects syntax errors
+4.3 AST Construction
+Uses node structures in C
+Represents expressions in tree format
+Helps in further processing
+4.4 Semantic Analysis
+Performs basic validation
+Ensures meaningful expressions
+Detects invalid constructs
+4.5 Intermediate Code Generation
+Generates simple output
+Displays confirmation messages
+Represents processed statements
+
+5. Implementation Details
+
+Tools Used:
+Flex (Lexical Analyzer Generator)
+Bison (Parser Generator)
+C Programming Language
+Visual Studio Code
+Files:
+lexer.l → token definitions
+parser.y → grammar rules
+ast.c, ast.h → AST structure
+
+6. Input
+
+a = 5 + 3;
+b = a * 2;
+
+7. Output
+
+Assignment parsed
+Assignment parsed
+
+8. Advantages
+
+Simple and easy to understand compiler structure
+Demonstrates all major compiler phases
+Modular design for easy extension
+
+9. Limitations
+
+Supports only basic assignment statements
+No advanced semantic checks
+No optimization phase
+Limited error handling
+
+10. Conclusion
+
+The project successfully demonstrates the core concepts of compiler design 
+including lexical analysis, parsing, and basic semantic validation. 
+It provides a clear understanding of how a compiler processes input step by step.
+The modular design ensures that the system can be extended further for more complex features.
